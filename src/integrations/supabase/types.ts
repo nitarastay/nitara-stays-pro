@@ -33,6 +33,7 @@ export type Database = {
           status: string
           total: number
         }
+        ComputedFields: never
         Insert: {
           addons?: string
           check_in: string
@@ -78,6 +79,7 @@ export type Database = {
           item_key: string
           kind: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -99,6 +101,7 @@ export type Database = {
           name: string
           quote: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -119,6 +122,7 @@ export type Database = {
           room_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           price: number
           room_id: string
@@ -142,6 +146,7 @@ export type Database = {
           storage_path: string | null
           url: string
         }
+        ComputedFields: never
         Insert: {
           alt?: string
           category?: string
@@ -170,6 +175,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
